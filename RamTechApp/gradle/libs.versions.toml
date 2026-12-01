@@ -8,7 +8,8 @@ lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
 kotlin = "2.2.10"
 composeBom = "2026.02.01"
-ksp = "2.2.10-2.0.2"
+# Integrante 1: KSP2 compatible con las fuentes generadas y Kotlin integrado de AGP 9.
+ksp = "2.3.14"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }

@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    // Integrante 1: KSP genera las implementaciones de los DAO de Room.
     alias(libs.plugins.ksp)
 }
 
@@ -38,6 +39,7 @@ android {
 
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
+    // Integrante 1: dependencias de persistencia local; se conserva la versión compartida.
     implementation("androidx.room:room-runtime:2.8.5")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0")
     implementation("androidx.room:room-ktx:2.8.5")
