@@ -7,4 +7,12 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="azul_marino">#2E2E42</color>
+    <color name="azul_oscuro">#4F4F70</color>
+    <color name="turquesa_oscuro">#6B6B99</color>
+    <color name="turquesa">#8888C2</color>
+    <color name="azul_pastel">#A4A4EB</color>
+    <color name="azul_pastel_oscuro">#807CEB</color>
+    <color name="azul_pastel_grisaseo">#BAB2EB</color>
 </resources>
