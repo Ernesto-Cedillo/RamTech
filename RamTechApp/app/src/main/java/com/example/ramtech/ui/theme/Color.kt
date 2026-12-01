@@ -2,10 +2,11 @@ package com.example.ramtech.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Paleta RAMTECH compartida por las pantallas de la aplicación.
+val Purple80 = Color(0xFFBAB2EB)
+val PurpleGrey80 = Color(0xFFA4A4EB)
+val Pink80 = Color(0xFF8888C2)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val Purple40 = Color(0xFF6B6B99)
+val PurpleGrey40 = Color(0xFF4F4F70)
+val Pink40 = Color(0xFF2E2E42)
