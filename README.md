@@ -21,4 +21,6 @@ Para ejecutarlas en el proyecto compartido, una vez incorporadas las dependencia
 .\gradlew.bat :app:connectedDebugAndroidTest
 ```
 
-La navegación y el carrito existentes todavía requieren `ArmadorView`, `VentasView`, `CarritoViewModel`, `LineaCarrito` y `TipoCambioViewModel`; su implementación pertenece a las otras secciones. Esta entrega no reemplaza esas pantallas ni sus modelos de vista.
+La navegación, el catálogo y el carrito todavía requieren `ArmadorView`, `VentasView`, `ProductoRepository`, `ProductoViewModel` y `TipoCambioViewModel`; su implementación pertenece a las otras secciones. Esta entrega no reemplaza esas pantallas ni sus modelos de vista.
+
+Se incorporaron a esta rama los cambios de `main` que agregan `CatalogoView`, `CarritoRepository`, `CarritoViewModel` y `LineaCarrito`. Los archivos de base de datos del integrante 1 se conservaron; los cambios nuevos no modificaban esos archivos.
